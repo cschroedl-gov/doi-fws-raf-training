@@ -22,6 +22,7 @@ module:
   clamav: 0
   components: 0
   config: 0
+  config_ignore: 0
   content_moderation: 0
   contextual: 0
   csv_serialization: 0
