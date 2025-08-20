@@ -1,0 +1,8 @@
+#!/bin/sh
+
+## Description: Installs the wfs theme
+## Usage: install-theme
+## Example: "ddev install-theme"
+
+cd "${DDEV_APPROOT}/web/themes/custom/fws_raf"
+npm install
