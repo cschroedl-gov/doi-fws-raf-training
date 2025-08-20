@@ -1,0 +1,16 @@
+name: 'Training Resources Dir'
+description: 'Resource dir functionality'
+type: 'Site'
+
+config:
+  actions:
+    user.role.content_publisher:
+      grantPermissions:
+        - 'create resources content'
+        - 'delete any resource content'
+        - 'edit any resource content'
+    user.role.content_editor:
+      grantPermissions:
+        - 'create resource content'
+        - 'delete any resource content'
+        - 'edit any resource content'

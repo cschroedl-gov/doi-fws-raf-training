@@ -1,0 +1,36 @@
+uuid: 25962e04-1287-4ab5-a4d9-24593c343fec
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+    - node_revision_delete
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+  node_revision_delete:
+    amount:
+      status: false
+      settings:
+        amount: 0
+    created:
+      status: false
+      settings:
+        age: 1
+    drafts:
+      status: false
+      settings:
+        age: 1
+    only_drafts:
+      status: false
+      settings:
+        age: 0
+name: Resource
+type: resource
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

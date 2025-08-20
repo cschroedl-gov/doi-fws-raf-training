@@ -1,0 +1,19 @@
+uuid: 9b268b66-ae82-4367-b222-9475d068bd03
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_my_great_field
+    - node.type.blowg
+id: node.blowg.field_my_great_field
+field_name: field_my_great_field
+entity_type: node
+bundle: blowg
+label: 'MY GREAT FIELD'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
