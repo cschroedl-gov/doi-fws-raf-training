@@ -1,0 +1,35 @@
+uuid: bf65d8e7-449f-4f52-a05c-9a4bf86303db
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_difficulty
+    - node.type.course
+  module:
+    - range
+id: node.course.field_difficulty
+field_name: field_difficulty
+entity_type: node
+bundle: course
+label: Difficulty
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 0
+  max: 5
+  field:
+    prefix: ''
+    suffix: ''
+  from:
+    prefix: ''
+    suffix: ''
+  to:
+    prefix: ''
+    suffix: ''
+  combined:
+    prefix: ''
+    suffix: ''
+field_type: range_integer

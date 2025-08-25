@@ -1,0 +1,19 @@
+uuid: cf3c9013-5b86-41cc-8187-f42c4750dfc8
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.course
+  module:
+    - node
+id: course_editor
+label: 'Course Editor'
+weight: 4
+is_admin: null
+permissions:
+  - 'create course content'
+  - 'delete course revisions'
+  - 'delete own course content'
+  - 'edit own course content'
+  - 'revert course revisions'
+  - 'view course revisions'

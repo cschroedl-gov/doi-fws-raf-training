@@ -1,0 +1,14 @@
+uuid: cdc0ed0a-a478-4f44-908d-de14116e34cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.course_editor
+  module:
+    - user
+id: user_add_role_action.course_editor
+label: 'Add the Course Editor role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: course_editor

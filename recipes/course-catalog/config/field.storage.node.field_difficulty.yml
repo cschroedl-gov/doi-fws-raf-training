@@ -1,0 +1,19 @@
+uuid: b82a626c-638d-42d5-9f70-3cd5b34b30bb
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - range
+id: node.field_difficulty
+field_name: field_difficulty
+entity_type: node
+type: range_integer
+settings: {  }
+module: range
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

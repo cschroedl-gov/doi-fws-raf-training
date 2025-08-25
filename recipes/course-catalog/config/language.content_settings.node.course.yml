@@ -1,0 +1,11 @@
+uuid: 42e52a3c-8788-4a68-8af1-165f8267f0e6
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.course
+id: node.course
+target_entity_type_id: node
+target_bundle: course
+default_langcode: site_default
+language_alterable: false

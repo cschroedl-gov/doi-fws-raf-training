@@ -1,0 +1,11 @@
+name: 'Course Catalog'
+description: 'Course Catalog'
+type: 'Site'
+
+config:
+  actions:
+    user.role.course_editor:
+      grantPermissions:
+        - 'create resources content'
+        - 'delete resource content'
+        - 'edit resource content'
