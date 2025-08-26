@@ -6,6 +6,8 @@ dependencies:
     - node.type.course
   module:
     - node
+_core:
+  default_config_hash: W_vfBDrY5mcnanWStBsMruqmGCQbluawyouugolUXhY
 id: course_editor
 label: 'Course Editor'
 weight: 4

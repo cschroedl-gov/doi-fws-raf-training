@@ -27,6 +27,8 @@ third_party_settings:
       status: false
       settings:
         age: 0
+_core:
+  default_config_hash: Ht7bjmK0yVVYswt_OYb3ctldKzIEzB8G94LcJiDkamc
 name: Course
 type: course
 description: 'GO TO SCHOOL'

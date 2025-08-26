@@ -5,6 +5,8 @@ dependencies:
   module:
     - node
     - range
+_core:
+  default_config_hash: 0Qgbwz7uGF5bUmpZ1c8kibGME9CfuRJnTLIK9Teeqxw
 id: node.field_difficulty
 field_name: field_difficulty
 entity_type: node

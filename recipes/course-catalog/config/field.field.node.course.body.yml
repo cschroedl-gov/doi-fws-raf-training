@@ -7,6 +7,8 @@ dependencies:
     - node.type.course
   module:
     - text
+_core:
+  default_config_hash: _kd6r7krbYIl5d7HsLo4MpsDp7S4nQGziEibWVehT0w
 id: node.course.body
 field_name: body
 entity_type: node

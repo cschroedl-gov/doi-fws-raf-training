@@ -7,6 +7,8 @@ dependencies:
     - node.type.course
   module:
     - datetime
+_core:
+  default_config_hash: ezxImu_5JJ50uorhIsBeD1te33yME4JZm2voLDxNuDE
 id: node.course.field_end_date
 field_name: field_end_date
 entity_type: node

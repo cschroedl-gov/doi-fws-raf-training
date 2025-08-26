@@ -5,6 +5,8 @@ dependencies:
   module:
     - datetime
     - node
+_core:
+  default_config_hash: xZQhZv7fcqq-ieZtuiF0IjdhmvLVKzjtoxrGELq7k3M
 id: node.field_end_date
 field_name: field_end_date
 entity_type: node

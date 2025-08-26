@@ -12,6 +12,8 @@ dependencies:
   module:
     - text
     - user
+_core:
+  default_config_hash: s3PRpP-R8ldrTaICK7ic2AYsu7BN3R6to5f6GKNRlqE
 id: node.course.teaser
 targetEntityType: node
 bundle: course

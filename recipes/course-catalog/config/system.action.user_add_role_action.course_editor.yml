@@ -1,4 +1,4 @@
-uuid: cdc0ed0a-a478-4f44-908d-de14116e34cd
+uuid: 4ed169f9-5d7d-4b85-aecd-ae2827ba79a6
 langcode: en
 status: true
 dependencies:
@@ -6,6 +6,8 @@ dependencies:
     - user.role.course_editor
   module:
     - user
+_core:
+  default_config_hash: 1VtDpY9FbOoABktYPt6kXKa6r5OR2AiD_K1cICr4KSM
 id: user_add_role_action.course_editor
 label: 'Add the Course Editor role to the selected user(s)'
 type: user

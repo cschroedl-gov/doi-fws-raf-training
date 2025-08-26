@@ -1,0 +1,22 @@
+uuid: b6871075-475a-4ba4-8005-d16f13a60a72
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: courses
+label: COURSES
+type: 'canonical_entities:node'
+pattern: 'courses/[node:title]'
+selection_criteria:
+  171ae591-3e63-4600-86d9-bd1a2041e0f7:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 171ae591-3e63-4600-86d9-bd1a2041e0f7
+    context_mapping:
+      node: node
+    bundles:
+      course: course
+selection_logic: and
+weight: -5
+relationships: {  }

@@ -4,6 +4,8 @@ status: true
 dependencies:
   config:
     - node.type.course
+_core:
+  default_config_hash: p5E5e6QF-emdInuf9Lfyzxr5jKbGQdVeOgqQG7tfNg8
 id: node.course.title
 field_name: title
 entity_type: node

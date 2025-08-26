@@ -1,4 +1,4 @@
-uuid: bf7bb32f-ca25-4ec3-b759-0af89479313d
+uuid: 7aabc3ac-50ba-4025-bfa7-49d87e2e8e41
 langcode: en
 status: true
 dependencies:
@@ -6,6 +6,8 @@ dependencies:
     - user.role.course_editor
   module:
     - user
+_core:
+  default_config_hash: EWIebd3JpxEA13grW3pIcuWFK5NtYjFw2TvWYvZYByQ
 id: user_remove_role_action.course_editor
 label: 'Remove the Course Editor role from the selected user(s)'
 type: user

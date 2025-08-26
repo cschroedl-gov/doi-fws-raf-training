@@ -13,6 +13,8 @@ dependencies:
     - path
     - range
     - text
+_core:
+  default_config_hash: _Ib9jbCZwBkXLTUaAQYW8Aq433NcpEu4RXwZIO1_ZKg
 id: node.course.default
 targetEntityType: node
 bundle: course
