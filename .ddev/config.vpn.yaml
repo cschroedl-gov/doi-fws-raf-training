@@ -1,0 +1,5 @@
+web_environment:
+  - NODE_EXTRA_CA_CERTS=/usr/local/share/ca-certificates/node_ca_certs.pem
+hooks:
+  post-start:
+    - exec: "cat $CAROOT/rootCA.pem /usr/local/share/ca-certificates/DOIRootCA2.crt > /usr/local/share/ca-certificates/node_ca_certs.pem"
